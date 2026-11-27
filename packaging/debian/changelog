@@ -1,0 +1,11 @@
+tuxbone (0.1.0) unstable; urgency=medium
+
+  * Initial release: penguin themed Backbone solitaire for two packs
+    with a backbone, tailbone, eight ribs and eight foundations, Easy
+    (3 passes, 5 hints) and Hard (2 passes, 2 hints) levels, hints that
+    refill after every 10th foundation card (Joker-Tux indicator), drag
+    and drop, double click to foundation, unlimited undo, saved games,
+    statistics, Hungarian and English user interface, sound effects and
+    music.
+
+ -- Siposs Attila <sipiatti@gmail.com>  Fri, 27 Nov 2026 12:00:00 +0100

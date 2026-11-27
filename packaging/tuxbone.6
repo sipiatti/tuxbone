@@ -1,0 +1,83 @@
+.TH TUXBONE 6 "2026-11-27" "tuxbone @VERSION@" "Games"
+.SH NAME
+tuxbone \- penguin-themed Backbone solitaire for two packs
+.SH SYNOPSIS
+.B tuxbone
+.RB [ \-\-fullscreen ]
+.RB [ \-\-mute ]
+.RB [ \-\-lang " " hu | en ]
+.RB [ \-\-version ]
+.RB [ \-h | \-\-help ]
+.SH DESCRIPTION
+.B tuxbone
+is the classic Backbone patience played with two packs (104 cards).
+The backbone is two columns of 11 cards with a 23rd card, the tailbone,
+lying across their foot; the tailbone must be played first, then the
+lowest card of each column is available. Eight ribs, four on each side,
+are built down in suit one card at a time, and any card may fill an empty
+rib. Eight foundations are built up in suit from Ace to King. The stock is
+turned one card at a time: Easy allows 3 passes through it and up to
+5 hints, Hard 2 passes and 2 hints. After every 10th card placed on the
+foundations one hint is given back (never above the maximum); the
+Joker-Tux card next to the hint button fills with colour as the next
+hint approaches.
+.SH OPTIONS
+.TP
+.B \-\-fullscreen
+Start in fullscreen mode.
+.TP
+.B \-\-mute
+Do not open the audio device (no music, no sound effects).
+.TP
+.BR \-\-lang " " hu | en
+User interface language (default: the saved setting, initially Hungarian).
+.TP
+.B \-\-version
+Print the version and exit.
+.TP
+.BR \-h ", " \-\-help
+Show a short help text and exit.
+.SH CONTROLS
+.TP
+.B Drag and drop
+move a card
+.TP
+.BR "Double click" " or " "right click"
+send a card to a foundation (or to a fitting rib)
+.TP
+.BR Space ", " D " or a click on the stock"
+turn a card; turn the waste over when the stock is empty
+.TP
+.B H
+hint
+.TP
+.BR U ", " Backspace " or " Ctrl+Z
+undo
+.TP
+.B A
+collect every card that can go to the foundations now
+.TP
+.B N
+new game
+.TP
+.BR P " or " Esc
+pause menu
+.TP
+.BR M " / " S
+music / sound effects on/off
+.TP
+.B F11
+toggle fullscreen
+.SH FILES
+.TP
+.I ~/.local/share/tuxbone/progress.json
+settings, statistics and the game in progress (honours
+.BR XDG_DATA_HOME ).
+.SH ENVIRONMENT
+.TP
+.B TUXBONE_DATA_DIR
+override the directory of
+.IR progress.json .
+.SH AUTHOR
+Siposs Attila <sipiatti@gmail.com>. Created with vibe coding, with the help of Grok Bot. Code under the MIT (Expat) license; artwork and audio
+CC0\-1.0; Baloo 2 font under the SIL Open Font License 1.1.

@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Name=TuxBone
+Name[hu]=TuxBone
+GenericName=Backbone Solitaire
+GenericName[hu]=Gerinc pasziánsz
+Comment=Penguin Backbone solitaire with two packs of cards
+Comment[hu]=Pingvines Backbone (gerinc) pasziánsz két pakli kártyával
+Exec=tuxbone
+Icon=tuxbone
+Terminal=false
+Categories=Game;CardGame;
+Keywords=solitaire;patience;backbone;cards;penguin;linux;
+Keywords[hu]=pasziánsz;kártya;gerinc;pingvin;

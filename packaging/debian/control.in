@@ -1,0 +1,20 @@
+Package: tuxbone
+Version: @VERSION@
+Architecture: all
+Maintainer: @MAINTAINER@
+Installed-Size: @INSTALLED_SIZE@
+Depends: python3 (>= 3.10), python3-pygame (>= 2.1)
+Section: games
+Priority: optional
+Description: penguin-themed Backbone solitaire for two packs
+ TuxBone is a cheerful card game: the classic Backbone patience played
+ with two packs (104 cards). A backbone of two 11-card columns, locked
+ by a crosswise tailbone card, sits between eight ribs that are built
+ down in suit. Move every card to the eight foundations, Ace to King.
+ .
+ Easy allows three passes through the stock and up to five hints, Hard
+ two passes and two hints. Every tenth card on the foundations refills a
+ hint, shown by a Joker-Tux card that fills with colour. Features drag
+ and drop, double click to send cards home, unlimited undo, saved games,
+ statistics, sound effects and music. The user interface is in
+ Hungarian and English.

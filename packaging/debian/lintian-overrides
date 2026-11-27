@@ -1,0 +1,10 @@
+# The game bundles its own OFL font (Baloo 2); it is not packaged in Debian/Ubuntu.
+tuxbone: font-in-non-font-package [usr/share/tuxbone/tuxbone/assets/fonts/*]
+tuxbone: font-outside-font-dir [usr/share/tuxbone/tuxbone/assets/fonts/*]
+# The OFL licence text is kept next to the bundled font, as the OFL requires it to travel with the font.
+tuxbone: package-contains-documentation-outside-usr-share-doc [usr/share/tuxbone/tuxbone/assets/fonts/OFL.txt]
+# The real launcher is /usr/games/tuxbone; /usr/bin/tuxbone is only a compatibility symlink
+# so the command works even where /usr/games is not on PATH.
+tuxbone: package-section-games-but-has-usr-bin
+# Python package directory inside the private module dir (/usr/share/<pkg>/<pkg>/), the usual layout.
+tuxbone: repeated-path-segment tuxbone [usr/share/tuxbone/tuxbone/]
